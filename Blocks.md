@@ -2,14 +2,15 @@
 * title
 * route
 * date range
-* route on map
+* route on the map
  
 # Other blocks contain
+** Mandatory:
 * title
 * date range
 * map / route map
 
-# Other blocks CAN contain
+**NOT Mandatory:
 * route
 * text
 * table
