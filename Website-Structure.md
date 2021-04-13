@@ -1,10 +1,12 @@
-# Title block:
+#
+## Block which can fill the site
+### Title block:
 * title
 * route
 * date range
 * route on the map
  
-# Other blocks contain
+### Other blocks contain
 ** Mandatory:
 * title
 * date range
@@ -19,7 +21,6 @@
 * link to booking
 
  
-
 example of long travel:
 https://long-travel.live/blog.php?article=20190720_0811_Balcans
 
