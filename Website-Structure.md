@@ -1,5 +1,8 @@
-#
-## Block which can fill the site
+# Website structure
+![Website Structure](https://github.com/scholokov/qax-long-travel/blob/Nazar/Website%20structure.jpg)
+
+
+#Blocks which can fill the site
 ### Title block:
 * title
 * route
