@@ -1,1 +1,0 @@
-![](https://github.com/tatianasheremet/hedgehog/commit/55fec211ded35df4ba5b52ff4fd34edcd0aa190a)
