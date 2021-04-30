@@ -18,7 +18,7 @@
 |duration| 999|-|duration of travel| digits only|text|
 |distance| 999|+|distance of travel| digits only|text|
 |country|["Ukraine","France"]|+|countries|Eng, Urk, Rus characters only|array|
-|map|"https://www.google.com/maps/embed?pb=!1m34!1m12!1m3!1d654803.3113192053!2d29.7457|+|Google Map link|any characters, without special|link|
+|map|https://www.google.com/maps/embed?pb=!1m34!1m12!1m3!1d654803.3113192053!2d29.7457|+|Google Map link|any characters, without special|link|
 
 
 
