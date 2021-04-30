@@ -1,9 +1,9 @@
-JSON Structure:
+## JSON Structure:
 
-HEAD
+[HEAD]
 
-Article 1
+[Article 1]
 
-Article 2
+[Article 2]
 
 ...
