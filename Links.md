@@ -8,7 +8,7 @@
 * [Sketch from BA](https://www.figma.com/file/7VBsO0YgdtiG8WjgBjq7AZ/Travel-Blog-Sketch?node-id=0%3A1)
 * [Design](https://www.figma.com/file/LSXXeceonfyPqV6wKwNNqQ/QAX-4.0-Travel?node-id=0%3A1)
 * [Design](https://www.figma.com/file/Nv8PglfFv8SC3Spi4BQIEJ/qax?node-id=0%3A1)
-
+* [TestRail](https://qaxcampqa.testrail.io/)
 
 
 # Trip examples
