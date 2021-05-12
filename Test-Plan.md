@@ -1,3 +1,3 @@
 Test Plan
 
-[Test Plan 0.2](https://drive.google.com/file/d/1uBPqdNqJrLxDdNml0-mSlsK8rI6aIM3-/view?usp=sharing)
+[Test Plan](https://docs.google.com/document/d/1s8S8UxbYHEb2CoRCEPMw0XpPwLf7s2ZEZxf6j0Y16uA/edit?usp=sharing)
