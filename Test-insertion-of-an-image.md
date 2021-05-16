@@ -1,1 +1,2 @@
 ![Puppy](https://www.cesarsway.com/wp-content/uploads/2015/06/puppy-checklist.png)
+![Image 2](https://github.com/scholokov/qax-long-travel/blob/Tania-(PM)/screenshot-ingolos.ru-2021.04.26-22_05_01.png)
