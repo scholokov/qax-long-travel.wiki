@@ -10,6 +10,9 @@ It should have at least the following operation modes:
 * Normal Screen
 * Full Screen
 
+### Full Screen Mode
+When on full screen mode, the Media gallery block should increase in size and take most of the screen space
+
 ### Dynamic effects
 
 | Element | Trigger | Action | Platform (all if not précisé) |
@@ -19,9 +22,8 @@ It should have at least the following operation modes:
 | Preview media icon | Mouse Scroll to the up/down / Swipe to the left/right | Scroll the Row of previews to the left/right | |
 | Preview media icon | Mouse Left-Click / Tap & Drag / Swipe to the left/right | Scroll the Row of previews to the left/right | |
 | Arrow at the left/right side of the **main scene** | When extreme left/right media is placed to the **Main scene** | Disparaître | |
-| Full screen mode button | Mouse Left-Click / Tap | Switch on/off the Full screen operation mode| |
+| Full screen mode button | Mouse Left-Click / Tap | Enter/Quit the Full screen operation mode| |
 
 ### Additional requirements
 1. The Media gallery functions the same way regardless the operation mode selected
 2. When a media is placed to the **Main scene**, its quality should be changed from the "preview" one, to the "real" one
-
