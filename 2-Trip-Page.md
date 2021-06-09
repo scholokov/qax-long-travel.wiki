@@ -1,4 +1,4 @@
-The Trip page should use the "lazy loading" principle: the Client loads only the elements located at the screen. On scroll, the Client loads other  elements if not previously loaded
+The Trip page should use the "lazy loading" principle: the Client loads only the elements located at the screen. On scroll, the Client loads other  elements if they are not previously loaded
 
 ## Media gallery
 
