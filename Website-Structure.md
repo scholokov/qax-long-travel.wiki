@@ -30,7 +30,7 @@
 * route
 * text
 * table
-* photo gallery
+* photo/video gallery
 * youtube video
 * link for booking
 
