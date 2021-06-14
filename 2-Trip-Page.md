@@ -27,3 +27,11 @@ When on full screen mode, the Media gallery block should increase in size and ta
 ### Additional requirements
 1. The Media gallery functions the same way regardless the operation mode selected
 2. When a media is placed to the **Main scene**, its quality should be changed from the "preview" one, to the "real" one
+
+
+### Technical requirements:
+1. Images should be downloaded only in the "viewscreen"
+2. Full image should be downloaded only for the first image in the gallery
+3. In the "Row of previews" should be shown only preview images (not a full images)
+4. In the "Row of previews" should be downloaded only "visible" images
+5. Full image should be downloaded only after getting focus on it
